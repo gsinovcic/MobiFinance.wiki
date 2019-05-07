@@ -7,7 +7,7 @@ Ivan Sršen 44151/15-R
 
 Hrvoje Šoštarić 44151/15-R
 
-* [1. O projektu - Autor: Hrvoje Šoštarić ](#o-projektu---autor-hrvoje-Šoštarić)
+* [1. O projektu](#o-projektu)
 * [2. Zaduženja članova tima - Autor: Hrvoje Šoštarić](#zaduženja-članova-tima---autor-hrvoje-Šoštarić)
 * [3. Korištene tehnologije- Autor: Hrvoje Šoštarić](#korištene-tehnologije--autor-hrvoje-Šoštarić)
 * [4.Projektni tim- Autor:Hrvoje Šoštarić](#projektni-tim---autor-hrvoje-Šoštarić-ivan-sršen-goran-sinovčić)
@@ -18,7 +18,7 @@ Hrvoje Šoštarić 44151/15-R
 * [9. Troškovnik projekta -Autor: Hrvoje Šoštarić](#troškovnik-projekta--autor-hrvoje-Šoštarić)
 * [10. Ponuda naručitelju -Autor: Hrvoje Šoštarić](#ponuda-naručitelju--autor-hrvoje-Šoštarić)
 
-## O projektu - Autor: Hrvoje Šoštarić
+## O projektu
 Aplikacija je namijenjena djelatnicima jedne bankarske institucije. Aplikacija omogućava djelatnicima da pregledavaju račune klijenta, izračunava otplatne tablice i generira uplatnicu za sljedeću ratu kredita. Sustav za odobravanje kredita sam daje prijedloge o procjeni rizika klijenta te daje svoj prijedlog djelatniku, koji daje svoju konačnu odluku. Dio za odobravanje kredita realizirali bi kao DLL. Djelatnik može pregledati račune i ugovorene usluge za sve klijente. Aplikacija omogućava izračun otplatne tablice koja korisniku može pomoći u planiranju financijskih obveza u budućnosti. Također, naš sustav omogućio bi djelatniku generiranje uplatnica za kunske kredite. Plan je napraviti barem aplikaciju za minimalno dva tipa korisnika.
 
 ## Zaduženja članova tima - Autor: Hrvoje Šoštarić
