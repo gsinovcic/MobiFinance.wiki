@@ -178,7 +178,7 @@ Ovdje ćemo obraditi opis dizajna sustava. Pokazati ćemo arhitekturu sustava, d
 ### 2.1 Arhitektura aplikacije Autor:Goran Sinovčić, Ivan Sršen
 
 
-![Arhitektura aplikacije](https://github.com/foivz/r18061/blob/master/Arhitektura%20aplikacije.png)
+![Arhitektura aplikacije](https://github.com/gsinovcic/MobiFinance/blob/master/Arhitektura%20aplikacije.png)
 
 Za aplikaciju MobiFinance odlučio sam se za arhitekturu koju ću pobliže objasniti. Za komunikaciju s bazom koristimo Microsoftov Entity Framework. Preslikani modeli baze podataka nalaze se u MobiFinance.Model projektu. Svaka klasa u tom projektu predstavlja jednu tablicu u bazi podataka. Odlučio sam se u ovom projektu koristiti code-first pristup, što znači da izmjenama u klasama modela, mijenjamo model baze podataka.  
 
@@ -206,20 +206,20 @@ U slučaju da je izabrana opcija za kreiranje zahtjeva za kredit, otvara se form
 
 U slučaju da je izabrana opcija za otvaranje štednje, otvara se forma za otvaranje štednje. Na formi su prikazani detalji klijenta i detalji tipa štednje koji je odabran. Sama forma sadrži element za numerički unos u koji možemo unijeti vrijednost glavnice štednje. Drugi element je datepicker pomoću kojeg možemo izabrati datum početka štednje. U slučaju da odaberemo opciju trajni nalog, otvara se tablica na kojoj možemo izabrati neki od računa koji će se trajno teretiti. Pritiskom na gumb "Otvori štednju" otvara se štednja.
  
-![sad](https://github.com/foivz/r18061/blob/master/Slike/OpeningBankServices.png)
+![sad](https://github.com/gsinovcic/MobiFinance/blob/master/Slike/OpeningBankServices.png)
 Slika 1. Dijagram klasa za sustav za otvaranje usluga
 
 ### 2.3.2 Sustav za izradu otplatne tablice kredita
 
 Na samome početku zaposlenik aktivira prikaz forme za prikaz otplatne tablice, te mu se ista prikazuje na ekranu. Prilikom samog učitavanja forme upit iz baze dohvaća popis svih kredita i pohranjuje im nazive u padajući izbornik. Nakon toga korisnik odabire kedit te krećemo sa izračunavanjem otplatne tablice odabranog kredita.Prov se izračuna rekurzivna kamatna stopa te prema njoj i anuitet te se pomoću njih izračunavamo vrijednosti kamate razdoblja, ostatka duga, otplatne kvote, te otplaćenog dijela duga onoliko puta kolika je vrijednost roka otplate. Dok je brojač manji od broja otplate izračunavamo navedene vrijednosti te ih pohranjujemo u listu otplatne tablice. Nakon toga pohranjujemo izračunate vrijednosti pohranjujemo u listu koju prikazujemo na datagridViewu. Zatim korisnik ima mogućnost odabrati ispis otplatne tablice. Ako se odluči za odabir navedene naredbe odabire vrstu radnje te se ona izvrši(u slučaju izvoza u .pdf datoteku generira se na računalu).Ako se ne odluči za ispis podataka može zatvoriti formu te se dealociraju svi objekti i završava se rad sa funkcionalnošću.
 
-![aktivnost](https://github.com/foivz/r18061/blob/master/Slike/Aktivnost%20pravi.jpg)
+![aktivnost](https://github.com/gsinovcic/MobiFinance/blob/master/Slike/Aktivnost%20pravi.jpg)
 
 ### 2.3.3 Sustav za izradu uplatnice rate kredita
 
 Kod samog učitavanja forme FrmKreditiKorisnika u modulu baze podataka se šalju prema bazi podataka popis svih korisnika u bazi podataka.Baza podataka izvršava upit te vraća modulu rezultat upita. Modul vraća rezultat upita aplikaciji, te ga sama aplikacija sprema u listu te se rezutat prikazuje zaposleniku u datagrid-u. Zatim zaposlenik ima mogućnost odabrati korisnika, te se zatim modul pošalje bazi podataka upit za dohvaćanje svih aktivnih kredita odabranog klijenta/korisnika naše banke. Zatim slijedi odabir kredita ako postoje za prethodno odabranog klijenta, a ako klijent nema aktivnih kredita pristiskom na dugme za generiranje uplatnice će se javiti Messagebox sa porukom neuspjeha. Ako klijent posjeduje aktivne kredite onda se otvara forma FrmGotovaUplatnica. Novoj formi preko konstruktora proslijedimo odabrani kredit i klijenta, te se zatim računaju rekurzivna kamatna stopa, anuitet, anuitetu se decimalna točka zamjenjuje sa praznim stringom te se pomoću ovih parametara i još dodatnih generira PDF417 QR kod koji se zajedno sa prethodnim podacima prikazuje na uplatnici.
 
-![AktivnostGeneriranjaUplatnice](https://github.com/foivz/r18061/blob/master/MobiFinanceGeneriranjeUplatniceActivity.jpg)
+![AktivnostGeneriranjaUplatnice](https://github.com/gsinovcic/MobiFinance/blob/master/MobiFinanceGeneriranjeUplatniceActivity.jpg)
 
 ### 2.3.4 Sustav za ulaz u aplikaciju Autor: Goran Sinovčić
 
@@ -228,13 +228,13 @@ Zaposlenik otvara aplikaciju i pokazuje mu je ekran za login na kojem su dva pol
 LoginService klasa je servisna klasa koja služi za pristup bazi kroz DAL. Sadrži u sebi klasu IEmployeeRepository i HashedPassword. Implementira metodu CheckCredentials iz svog sučelja koja služi za provjeru ispravnosti korisničkog unosa naspram sadržaja na bazi. Pozivajući EmployeeRepository klasu ona vraća Employee tip podataka koji sadrži Hash i Salt enkodiran u Base64. Za to nam služi metoda Base64Decode, nakon čega imamo izvorni hash i salt. Klasa HashedPassword sadrži ta dva tipa podataka, te u sebi sadrži metodu Check koja nam služi za provjeru ispravnosti. 
 
 
-![Dijagram Sustava za login](https://github.com/foivz/r18061/blob/master/loginClassD.jpg)
+![Dijagram Sustava za login](https://github.com/gsinovcic/MobiFinance/blob/master/loginClassD.jpg)
 
 ## 2.6 ERA model Autor: Ivan Sršen, Goran Sinovčić
 
 Ovdje prikazujemo ERA model. To je model podataka koji ćemo koristiti u našoj aplikaciji.
 
-![ERA_model](https://github.com/foivz/r18061/blob/master/Slike/eraModel.png)
+![ERA_model](https://github.com/gsinovcic/MobiFinance/blob/master/Slike/eraModel.png)
 
 ### 3. Ostali Artefakti
  
