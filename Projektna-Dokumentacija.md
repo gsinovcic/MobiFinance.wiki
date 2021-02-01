@@ -18,7 +18,7 @@ Aplikacija je namijenjena djelatnicima jedne bankarske institucije. Aplikacija o
 
 1. Prijava djelatnika (Goran Sinovčić)
     o Prilikom ulaska u aplikaciju za početak rada od djelatnika se traži da unese login podatke i sigurnosnu šifru koja 
-       mu je dana od administratora.
+       mu je dana od administratora. Hashiran i saltan secure login bez vraćanja plaintexta iz baze.
 2. Sustav za otvaranje  računa i usluga (Ivan Sršen)
    Sustav radi izračun procjene rizika kako bi predložio i pobližio djelatniku rizik odobravanja za pojedinog klijenta te 
    donio konačnu odluku.
