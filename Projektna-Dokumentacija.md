@@ -77,21 +77,21 @@ Iznimke- Neradni dani | Sati
 
 Metodiku koju smo odabrali za razvoj softvera je vodopadni model. Plan projekta izrađen je u Microsoft Project alatu, a svrha je prikaz svih korištenih resursa, radnji i aktivnosti, uvid u vremenski raspon projekta te elemente koji su vezani uz financije. 
 
-![Metodologia](https://github.com/foivz/r18061/blob/master/Slike/MetodologijaRazvoja.jpg)
+![Metodologia](https://github.com/gsinovcic/MobiFinance/blob/master/Slike/MetodologijaRazvoja.jpg)
 
 ## Terminski plan
 
 Sljedeće slike prikazuju terminski plan izvedbe našeg projektnog plana, te prikazuje tko je zadužen za koju aktivnost.
 
-![RasporedFaza](https://github.com/foivz/r18061/blob/master/Slike/PiPlanfinalRaspored.gif)
+![RasporedFaza](https://github.com/gsinovcic/MobiFinance/blob/master/Slike/PiPlanfinalRaspored.gif)
 
-![Gantogram](https://github.com/foivz/r18061/blob/master/Slike/PiPlanfinalGantogram.gif)
+![Gantogram](https://github.com/gsinovcic/MobiFinance/blob/master/Slike/PiPlanfinalGantogram.gif)
 
 ## Troškovnik projekta
 Na sljedećoj slici su prikazani troškovi svake faze izrade našeg projekta izrađenog pomoću Microsoft Projecta 2016.
 
-![Troškovi](https://github.com/foivz/r18061/blob/master/Slike/PiPlanfinal.gif)
+![Troškovi](https://github.com/gsinovcic/MobiFinance/blob/master/Slike/PiPlanfinal.gif)
 
 ## Ponuda naručitelju
    
-   Našu ponudu možete pregledati preko priloženog linka  [ovdje](https://github.com/foivz/r18061/blob/master/Ponuda.pdf).
+   Našu ponudu možete pregledati preko priloženog linka  [ovdje](https://github.com/gsinovcic/MobiFinance/blob/master/Ponuda.pdf).
