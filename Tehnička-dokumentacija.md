@@ -234,7 +234,7 @@ LoginService klasa je servisna klasa koja služi za pristup bazi kroz DAL. Sadr�
 
 Ovdje prikazujemo ERA model. To je model podataka koji ćemo koristiti u našoj aplikaciji.
 
-![ERA_model](https://github.com/gsinovcic/MobiFinance/master/Slike/eramodel.png)
+![ERA_model](https://github.com/gsinovcic/MobiFinance/blob/master/Slike/eramodel.png)
 
 ### 3. Ostali Artefakti
  
